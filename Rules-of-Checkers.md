@@ -1,5 +1,5 @@
 # The Basic Rules of Checkers
-_from http://www.chesslab.com/rules/CheckerComments2.html_
+_[source](http://www.chesslab.com/rules/CheckerComments2.html)_
 
 Checkers is a board game played between two players, who alternate moves. The player who cannot move, because he has no pieces, or because all of his pieces are blocked, loses the game. Players can resign or agree to draws.
 
